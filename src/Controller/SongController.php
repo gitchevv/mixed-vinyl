@@ -9,7 +9,7 @@ use Psr\Log\LoggerInterface;
 
 class SongController extends AbstractController
 {
-    #[Route('/api/songs/{id}')]
+    #[Route('/api/songs/{id}', name: "api_songs_get_one")]
     public function getSong($id, LoggerInterface $logger): Response 
     {
         // TODO query the database
